@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suyash Dubey — Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">SD<span class="nav__logo-dot">.</span></a>
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#featured">Projects</a></li>
+        <li><a href="#timeline">Journey</a></li>
+        <li><a href="#contact" class="nav__cta">Contact</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── MOBILE MENU ── -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Navigation menu">
+    <ul>
+      <li><a href="#about"    class="mobile-link">About</a></li>
+      <li><a href="#skills"   class="mobile-link">Skills</a></li>
+      <li><a href="#featured" class="mobile-link">Projects</a></li>
+      <li><a href="#timeline" class="mobile-link">Journey</a></li>
+      <li><a href="#contact"  class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero__content">
+      <p class="hero__eyebrow">
+        <span class="hero__status-dot"></span>
+        Open to opportunities &amp; collaborations
+      </p>
+      <h1 class="hero__name">Suyash Dubey</h1>
+      <div class="hero__tagline">
+        <span class="hero__static">I build&nbsp;</span>
+        <span class="hero__typed" id="typedText"></span>
+        <span class="hero__cursor" aria-hidden="true">|</span>
+      </div>
+      <p class="hero__bio">
+        B.Tech IT student at GL Bajaj Institute of Technology &amp; Management, Greater Noida — building real-time systems, computer vision applications, and scalable web platforms with a focus on clean code and meaningful impact.
+      </p>
+      <div class="hero__actions">
+        <a href="#featured" class="btn btn--primary">View My Work</a>
+        <a href="#contact"  class="btn btn--ghost">Get in Touch</a>
+      </div>
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </div>
+    <div class="hero__badge" aria-hidden="true">
+      <div class="hero__badge-inner">
+        <span class="hero__badge-num">B.Tech</span>
+        <span class="hero__badge-label">IT<br>Student</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">About</span>
+        <h2 class="section__title">Code that solves<br><em>real problems</em></h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>I'm a <strong>B.Tech Information Technology</strong> student at GL Bajaj Institute of Technology &amp; Management, Greater Noida, with a strong drive for building things that work — efficiently, reliably, and at scale.</p>
+          <p>My interests span <strong>computer vision</strong>, <strong>full-stack web development</strong>, and <strong>real-time systems</strong>. I enjoy taking a problem from first principles to a working solution, whether that's a gesture-controlled interface or a route-optimised ride-sharing platform.</p>
+          <p>Outside coursework, I sharpen my skills through hands-on projects, competitive problem solving, and exploring the intersection of software and the physical world.</p>
+          <div class="about__stats">
+            <div class="about__stat">
+              <span class="about__stat-num">2+</span>
+              <span class="about__stat-label">Projects Built</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-num">6+</span>
+              <span class="about__stat-label">Languages &amp; Tools</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-num">DSA</span>
+              <span class="about__stat-label">Core Strength</span>
+            </div>
+          </div>
+        </div>
+        <div class="about__visual">
+          <div class="about__avatar-wrap">
+            <div class="about__avatar">
+              <div class="about__avatar-initials">SD</div>
+            </div>
+            <div class="about__avatar-ring about__avatar-ring--1"></div>
+            <div class="about__avatar-ring about__avatar-ring--2"></div>
+          </div>
+          <div class="about__tags">
+            <span class="tag">Java</span>
+            <span class="tag">Python</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">MERN Stack</span>
+            <span class="tag">Git</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section__header section__header--center">
+        <span class="section__tag">Expertise</span>
+        <h2 class="section__title">Skills &amp; Technologies</h2>
+      </div>
+      <div class="skills__grid">
+
+        <div class="skill-card glass">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3 class="skill-card__title">Computer Vision</h3>
+          <p class="skill-card__desc">OpenCV, MediaPipe — real-time gesture recognition, hand landmark tracking, low-latency video processing pipelines.</p>
+          <div class="skill-card__bar"><div class="skill-card__fill" data-width="85"></div></div>
+        </div>
+
+        <div class="skill-card glass">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3 class="skill-card__title">Languages</h3>
+          <p class="skill-card__desc">Java (primary), Python, C, HTML — writing clean, efficient code with a strong grasp of language fundamentals and memory models.</p>
+          <div class="skill-card__bar"><div class="skill-card__fill" data-width="88"></div></div>
+        </div>
+
+        <div class="skill-card glass">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg>
+          </div>
+          <h3 class="skill-card__title">Web Development</h3>
+          <p class="skill-card__desc">HTML, REST APIs, MERN Stack (actively learning) — building responsive, data-driven web applications end to end.</p>
+          <div class="skill-card__bar"><div class="skill-card__fill" data-width="75"></div></div>
+        </div>
+
+        <div class="skill-card glass">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5ZM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 class="skill-card__title">Data Structures &amp; Algorithms</h3>
+          <p class="skill-card__desc">Core CS fundamentals — arrays, trees, graphs, dynamic programming. Focus on writing optimal, well-reasoned solutions.</p>
+          <div class="skill-card__bar"><div class="skill-card__fill" data-width="82"></div></div>
+        </div>
+
+        <div class="skill-card glass">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          </div>
+          <h3 class="skill-card__title">Real-Time Systems</h3>
+          <p class="skill-card__desc">Designing latency-sensitive systems — from gesture detection pipelines to live data processing with performance as a first-class concern.</p>
+          <div class="skill-card__bar"><div class="skill-card__fill" data-width="80"></div></div>
+        </div>
+
+        <div class="skill-card glass">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </div>
+          <h3 class="skill-card__title">Tools &amp; Workflow</h3>
+          <p class="skill-card__desc">Git, GitHub, VS Code, IntelliJ IDEA — comfortable with version control, collaborative development, and productive tooling setups.</p>
+          <div class="skill-card__bar"><div class="skill-card__fill" data-width="78"></div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FEATURED PROJECT ── -->
+  <section class="section featured" id="featured">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Featured Project</span>
+        <h2 class="section__title">Gesture Control<br><em>System</em></h2>
+      </div>
+      <div class="featured__card glass">
+        <div class="featured__visual">
+          <div class="featured__demo">
+            <canvas id="gestureCanvas" class="featured__canvas" aria-label="Animated hand-tracking demo"></canvas>
+            <div class="featured__demo-label">Live Demo Preview</div>
+          </div>
+        </div>
+        <div class="featured__info">
+          <div class="featured__badges">
+            <span class="badge badge--violet">Computer Vision</span>
+            <span class="badge badge--blue">Python</span>
+            <span class="badge badge--cyan">OpenCV</span>
+            <span class="badge badge--outline">MediaPipe</span>
+          </div>
+          <h3 class="featured__title">Hand Gesture Control System</h3>
+          <p class="featured__desc">
+            A real-time, camera-based interface that translates hand gestures into system commands — no extra hardware beyond a webcam. Uses MediaPipe's 21-point landmark model and a custom gesture classifier to control system volume, screen brightness, and media playback entirely through hand movements.
+          </p>
+          <ul class="featured__highlights">
+            <li><span class="featured__highlight-icon">◈</span> 21-landmark hand tracking at 30 FPS on consumer hardware</li>
+            <li><span class="featured__highlight-icon">◈</span> Controls system volume &amp; screen brightness in real time</li>
+            <li><span class="featured__highlight-icon">◈</span> Optimised for low-latency, smooth gesture response</li>
+            <li><span class="featured__highlight-icon">◈</span> Built with Python, OpenCV &amp; MediaPipe</li>
+          </ul>
+          <div class="featured__actions">
+            <a href="https://github.com/SuyashDubey17/GestureControlSystem" target="_blank" rel="noopener noreferrer" class="btn btn--primary">View on GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section__header section__header--center">
+        <span class="section__tag">Work</span>
+        <h2 class="section__title">More Projects</h2>
+      </div>
+      <div class="projects__grid projects__grid--two">
+
+        <article class="project-card glass project-card--highlight">
+          <div class="project-card__top">
+            <div class="project-card__icon-wrap">
+              <svg class="project-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/><path d="M5 3 2 6l3 3"/><path d="M19 3l3 3-3 3"/></svg>
+            </div>
+            <div class="project-card__links">
+              <a href="#" aria-label="GitHub" class="project-card__link">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">EcoRide — Ride Sharing Platform</h3>
+          <p class="project-card__desc">A campus-based ride-sharing system with a smart matching algorithm for route optimisation. Designed to reduce solo commutes and lower the carbon footprint of daily travel — built on REST APIs and modern web technologies.</p>
+          <div class="project-card__tags">
+            <span class="tag tag--sm">REST APIs</span>
+            <span class="tag tag--sm">Web</span>
+            <span class="tag tag--sm">Algorithm</span>
+          </div>
+        </article>
+
+        <article class="project-card glass">
+          <div class="project-card__top">
+            <div class="project-card__icon-wrap">
+              <svg class="project-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <div class="project-card__links">
+              <a href="https://github.com/SuyashDubey17/GestureControlSystem" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="project-card__link">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Gesture Control System</h3>
+          <p class="project-card__desc">Real-time gesture recognition built with Python, OpenCV &amp; MediaPipe. Controls system volume and brightness through hand movements — no extra hardware needed.</p>
+          <div class="project-card__tags">
+            <span class="tag tag--sm">Python</span>
+            <span class="tag tag--sm">OpenCV</span>
+            <span class="tag tag--sm">MediaPipe</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TIMELINE ── -->
+  <section class="section timeline" id="timeline">
+    <div class="container">
+      <div class="section__header section__header--center">
+        <span class="section__tag">Journey</span>
+        <h2 class="section__title">The Road So Far</h2>
+      </div>
+      <div class="timeline__track">
+
+        <div class="timeline__item timeline__item--left reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card glass">
+            <span class="timeline__year">2024</span>
+            <h3 class="timeline__title">Started B.Tech IT</h3>
+            <p class="timeline__desc">Enrolled in Information Technology at GL Bajaj Institute of Technology &amp; Management, Greater Noida. Dove into programming with Java and C, building a strong foundation in computer science fundamentals.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item timeline__item--right reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card glass">
+            <span class="timeline__year">2025</span>
+            <h3 class="timeline__title">Discovered Computer Vision</h3>
+            <p class="timeline__desc">Built first OpenCV project and immediately found a new obsession. Started exploring MediaPipe, hand landmark detection, and real-time video processing pipelines.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item timeline__item--left reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card glass">
+            <span class="timeline__year">2026</span>
+            <h3 class="timeline__title">Gesture Control System</h3>
+            <p class="timeline__desc">Built a fully functional hand gesture controller using Python, OpenCV, and MediaPipe — enabling hardware-free system control through real-time camera input. Published to GitHub and presented to peers.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item timeline__item--right reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card glass">
+            <span class="timeline__year">2026</span>
+            <h3 class="timeline__title">EcoRide Platform</h3>
+            <p class="timeline__desc">Designed and developed a campus ride-sharing platform with a route-matching algorithm, built on REST APIs and web technologies. Focused on reducing solo commutes and improving campus mobility.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item timeline__item--left reveal">
+          <div class="timeline__dot timeline__dot--active"></div>
+          <div class="timeline__card glass timeline__card--active">
+            <span class="timeline__year">Now</span>
+            <h3 class="timeline__title">Building &amp; Exploring</h3>
+            <p class="timeline__desc">Deepening expertise in the MERN Stack, DSA, and real-time systems. Open to internships, collaborations, and projects at the intersection of software engineering and computer vision.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="contact__text">
+          <span class="section__tag">Contact</span>
+          <h2 class="section__title">Let's build something<br><em>remarkable</em></h2>
+          <p class="contact__desc">I'm currently open to internships, collaborative projects, and full-time opportunities. If you have an idea or role you'd like to discuss, my inbox is always open.</p>
+          <a href="#" onclick="openMail()" class="contact__email-btn">
+             suyashdubey2217@gmail.com
+            
+          </a>
+
+          <div class="contact__meta">
+            <div class="contact__meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16z"/></svg>
+              
+              <span>+91 9369680106</span>
+            </div>
+            <div class="contact__meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Greater Noida, India</span>
+            </div>
+          </div>
+          <div class="contact__socials">
+            <a href="https://github.com/SuyashDubey17" target="_blank" rel="noopener noreferrer" class="contact__social" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/suyash-dubey-0b1a95341/" target="_blank" rel="noopener noreferrer" class="contact__social" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="mailto:suyashdubey2217@gmail.com" class="contact__social" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="contact__card glass">
+          <div class="contact__card-header">Quick Message</div>
+          <div class="contact__field">
+            <label class="contact__label" for="contactName">Your Name</label>
+            <input id="contactName" type="text" class="contact__input" placeholder="Jane Doe" />
+          </div>
+          <div class="contact__field">
+            <label class="contact__label" for="contactEmail">Email</label>
+            <input id="contactEmail" type="email" class="contact__input" placeholder="jane@example.com" />
+          </div>
+          <div class="contact__field">
+            <label class="contact__label" for="contactMsg">Message</label>
+            <textarea id="contactMsg" class="contact__input contact__textarea" placeholder="Tell me about your project or opportunity..."></textarea>
+          </div>
+          <button class="btn btn--primary contact__submit" id="contactSubmit">Send Message</button>
+          <p class="contact__note" id="contactNote" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <span class="footer__copy">© 2025 Suyash Dubey. Designed &amp; built with ♥</span>
+        <a href="#hero" class="footer__back-top" aria-label="Back to top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 15l-6-6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
